@@ -1,0 +1,6 @@
+__pycache__/
+.idea/
+*.pyc
+.env
+geminiai.py
+geminiai2.py
